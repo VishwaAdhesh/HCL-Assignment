@@ -1,0 +1,6 @@
+git add login.css
+git commit --amend -m "Add login page"
+git log --oneline
+
+Explanation:
+Amending a commit rewrites the commit history by creating a new SHA-1 hash for the amended commit. If the original commit was already pushed to a shared remote branch, pushing the amended commit requires a force-push, which diverges history and causes synchronization conflicts for other collaborators.

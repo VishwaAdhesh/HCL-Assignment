@@ -1,0 +1,9 @@
+git rm --cached config.env
+git commit -m "Stop tracking config.env"
+git push origin main
+
+Explanation:
+Adding a file to .gitignore only prevents untracked files from being added to the repository index. Since config.env was already tracked by Git prior to editing .gitignore, Git continues monitoring its changes until it is explicitly untracked using git rm --cached.
+
+Recommended Security Action:
+Rahul must immediately rotate or change the exposed database password on the database server, as the secret has already been pushed to the remote repository and remains accessible in the commit history.

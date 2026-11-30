@@ -1,0 +1,7 @@
+Decision and Justification:
+We must choose to merge rather than rebase. Because feature/api is a shared branch that multiple developers (Arun and Kavya) have already pulled and are actively working on, rebasing would rewrite the branch commit history and necessitate a force-push. This would break commit ancestry and cause painful divergence for all collaborators; a standard merge preserves existing SHA-1 histories and integrates cleanly without disruption.
+
+Commands:
+git fetch origin
+git merge origin/main
+git push origin feature/api

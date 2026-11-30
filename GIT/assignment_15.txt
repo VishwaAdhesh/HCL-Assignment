@@ -1,0 +1,10 @@
+# 1. Start merge and list conflicted files:
+git merge feature/footer
+git diff --name-only --diff-filter=U
+
+# 2. Final resolved content of index.html:
+<title>TechSoft Student Portal</title>
+
+# 3. Mark file resolved and complete merge:
+git add index.html
+git commit -m "Resolve merge conflict in website title"

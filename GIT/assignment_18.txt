@@ -1,0 +1,9 @@
+# 1. Final content of the conflicting line in pricing.c:
+#define DISCOUNT_RATE 15
+
+# 2. Mark conflict resolved and continue rebase:
+git add pricing.c
+git rebase --continue
+
+# 3. Command to cancel the rebase:
+git rebase --abort
